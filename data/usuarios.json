@@ -1,0 +1,19 @@
+[
+  {
+    "nombre": "Lucía",
+    "email": "lucia_49_92@hotmail.com",
+    "edad": "33",
+    "ciudad": ""
+  },
+  {
+    "nombre": "Lucía",
+    "email": "lucia_49_92@hotmail.com",
+    "edad": "3",
+    "ciudad": "ade",
+    "intereses": [
+      "Meditación",
+      "Energía",
+      "Conciencia"
+    ]
+  }
+]

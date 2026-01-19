@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registro</title>
+</head>
+<body>
+
+<h1>Registro en Sueños Valenti</h1>
+
+<% if (errores.length > 0) { %>
+  <ul style="color:red;">
+    <% errores.forEach(error => { %>
+      <li><%= error %></li>
+    <% }) %>
+  </ul>
+<% } %>
+
+<form method="POST" action="/registro">
+
+  <label>Nombre:</label><br>
+  <input type="text" name="nombre" value="<%= datos.nombre || '' %>"><br><br>
+
+  <label>Email:</label><br>
+  <input type="email" name="email" value="<%= datos.email || '' %>"><br><br>
+
+  <label>Edad:</label><br>
+  <input type="number" name="edad" value="<%= datos.edad || '' %>"><br><br>
+
+  <label>Ciudad:</label><br>
+  <input type="text" name="ciudad" value="<%= datos.ciudad || '' %>"><br><br>
+
+  <label>Intereses:</label><br>
+  <input type="checkbox" name="intereses" value="Meditación"> Meditación<br>
+  <input type="checkbox" name="intereses" value="Energía"> Energía<br>
+  <input type="checkbox" name="intereses" value="Conciencia"> Conciencia<br><br>
+
+  <button type="submit">Registrarse</button>
+</form>
+
+<a href="/">Volver al inicio</a>
+
+</body>
+</html>
