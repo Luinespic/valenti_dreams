@@ -182,6 +182,8 @@ app.post("/registro", (req, res) => {
 
   fs.writeFileSync(rutaUsuarios, JSON.stringify(usuarios, null, 2));
 
+  logAccion(`Usuario creado: ${nombre} - ${email}`);
+
   res.redirect("/login");
 });
 
@@ -204,6 +206,8 @@ app.post("/login", (req, res) => {
 
   // LOGIN CORRECTO
   req.session.usuario = usuario;
+
+  logAccion(`Sesión iniciada: ${email}`);
 
   res.redirect("/perfil");
 });
