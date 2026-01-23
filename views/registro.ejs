@@ -1,43 +1,58 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-  <title>Registro</title>
+  <meta charset="UTF-8">
+  <title>Registro | Sueños Valenti</title>
+  <link rel="stylesheet" href="/css/styles.css">
 </head>
-<body>
+<body class="<%= tema %>">
 
-<h1>Registro en Sueños Valenti</h1>
+  <%- include('partials/header') %>
 
-<% if (errores.length > 0) { %>
-  <ul style="color:red;">
-    <% errores.forEach(error => { %>
-      <li><%= error %></li>
-    <% }) %>
-  </ul>
-<% } %>
+  <main class="page-content">
+    <h2>Registro de usuario</h2>
 
-<form method="POST" action="/registro">
+    <% if (errores && errores.length > 0) { %>
+      <ul class="error-list">
+        <% errores.forEach(error => { %>
+          <li><%= error %></li>
+        <% }) %>
+      </ul>
+    <% } %>
 
-  <label>Nombre:</label><br>
-  <input type="text" name="nombre" value="<%= datos.nombre || '' %>"><br><br>
+    <form action="/registro" method="POST" class="form">
+      <label>
+        Nombre
+        <input type="text" name="nombre" value="<%= datos?.nombre || '' %>">
+      </label>
 
-  <label>Email:</label><br>
-  <input type="email" name="email" value="<%= datos.email || '' %>"><br><br>
+      <label>
+        Email
+        <input type="email" name="email" value="<%= datos?.email || '' %>">
+      </label>
 
-  <label>Edad:</label><br>
-  <input type="number" name="edad" value="<%= datos.edad || '' %>"><br><br>
+      <label>
+        Edad
+        <input type="number" name="edad" value="<%= datos?.edad || '' %>">
+      </label>
 
-  <label>Ciudad:</label><br>
-  <input type="text" name="ciudad" value="<%= datos.ciudad || '' %>"><br><br>
+      <label>
+        Ciudad
+        <input type="text" name="ciudad" value="<%= datos?.ciudad || '' %>">
+      </label>
 
-  <label>Intereses:</label><br>
-  <input type="checkbox" name="intereses" value="Meditación"> Meditación<br>
-  <input type="checkbox" name="intereses" value="Energía"> Energía<br>
-  <input type="checkbox" name="intereses" value="Conciencia"> Conciencia<br><br>
+      <fieldset>
+        <legend>Intereses</legend>
+        <label><input type="checkbox" name="intereses" value="Meditación"> Meditación</label>
+        <label><input type="checkbox" name="intereses" value="Sueños lúcidos"> Sueños lúcidos</label>
+        <label><input type="checkbox" name="intereses" value="Energía"> Energía</label>
+      </fieldset>
 
-  <button type="submit">Registrarse</button>
-</form>
+      <button>Registrarse</button>
+    </form>
+  </main>
 
-<a href="/">Volver al inicio</a>
+  <%- include('partials/footer') %>
 
 </body>
 </html>

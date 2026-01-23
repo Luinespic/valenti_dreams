@@ -1,0 +1,26 @@
+<header class="site-header">
+  <h1>Sueños Valenti</h1>
+
+  <nav class="main-nav">
+    <ul>
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/preferencias">Preferencias</a></li>
+        <li><a href="/sesiones">Sesiones</a></li>
+      <% if (!usuario) { %>
+        <li><a href="/login">Login</a></li>
+        <li><a href="/registro">Registro</a></li>
+      <% } %>
+
+      
+
+      <% if (usuario) { %>
+        <li><a href="/perfil">Perfil</a></li>
+       <li>
+        <form action="/logout" method="GET" class="logout-form">
+         <button type="submit">Cerrar sesión</button>
+        </form>
+        </li>
+      <% } %>
+    </ul>
+  </nav>
+</header>

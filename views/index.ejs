@@ -1,10 +1,21 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
   <head>
+    <meta charset="UTF-8" />
     <title>Sueños Valenti</title>
+    <link rel="stylesheet" href="/css/styles.css" />
   </head>
-  <body>
-    <h1>Sueños Valenti</h1>
-    <p>Sesiones grupales para conectar con tu supra conciencia</p>
+  <body class="<%= tema %>">
+    <%- include('partials/header') %>
+
+    <main class="page-content">
+      <h2>Conecta con tu supra conciencia</h2>
+      <p>
+        Bienvenido al portal de Sueños Valenti, un espacio dedicado a las
+        sesiones grupales de conexión consciente y exploración interior.
+      </p>
+    </main>
+
+    <%- include('partials/footer') %>
   </body>
 </html>

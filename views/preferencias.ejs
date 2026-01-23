@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Preferencias | Sueños Valenti</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+
+  <body class="<%= tema %>">
+    <%- include('partials/header') %>
+
+    <main class="page-content">
+      <h2>Preferencias visuales</h2>
+
+      <form action="/tema/claro" method="GET" style="display: inline-block">
+        <button type="submit" class="btn">Tema claro</button>
+      </form>
+
+      <form action="/tema/oscuro" method="GET" style="display: inline-block">
+        <button type="submit" class="btn">Tema oscuro</button>
+      </form>
+    </main>
+
+    <%- include('partials/footer') %>
+  </body>
+</html>

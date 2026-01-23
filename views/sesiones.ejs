@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sesiones | Sueños Valenti</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body class="<%= tema %>">
+
+<%- include('partials/header') %>
+
+<main class="page-content">
+  <h2>Sesiones disponibles</h2>
+
+  <ul class="session-list">
+  <% sesiones.forEach(sesion => { %>
+    <li class="session-card">
+      <h3><%= sesion.nombre %></h3>
+
+      <p class="nivel">Nivel: <%= sesion.nivel %></p>
+
+      <p class="descripcion">
+        Sesión guiada para profundizar en tu desarrollo interior,
+        fomentar la calma mental y conectar con estados de conciencia
+        más elevados.
+      </p>
+
+      <p class="precio">Precio: <%= sesion.precio %>€</p>
+
+      <form action="/carrito/agregar/<%= sesion.id %>" method="GET">
+        <button>Añadir al carrito</button>
+      </form>
+    </li>
+  <% }) %>
+</ul>
+<% if (carrito && carrito.length > 0) { %>
+  <div class="carrito">
+    <h3>Carrito espiritual</h3>
+    <ul>
+      <% carrito.forEach(item => { %>
+        <li>
+          <strong><%= item.nombre %></strong> - <%= item.precio %>€
+        </li>
+      <% }) %>
+    </ul>
+    <form action="/carrito/vaciar" method="GET">
+      <button type="submit" class="btn">Vaciar carrito</button>
+    </form>
+  </div>
+<% } %>
+
+</main>
+
+<%- include('partials/footer') %>
+
+</body>
+</html>

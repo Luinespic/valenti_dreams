@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "Meditación Lunar",
+    "nivel": "Básico",
+    "duracion": "45 minutos",
+    "precio": 20,
+    "descripcion": "Sesión guiada para conectar con la energía lunar, ideal para iniciarse en la meditación y la introspección."
+  },
+  {
+    "id": 2,
+    "nombre": "Conexión Energética",
+    "nivel": "Intermedio",
+    "duracion": "60 minutos",
+    "precio": 35,
+    "descripcion": "Trabajo energético consciente para equilibrar cuerpo y mente, profundizando en la percepción interior."
+  },
+  {
+    "id": 3,
+    "nombre": "Viaje de Conciencia",
+    "nivel": "Avanzado",
+    "duracion": "90 minutos",
+    "precio": 50,
+    "descripcion": "Experiencia profunda de exploración onírica y expansión de la conciencia guiada por un terapeuta espiritual."
+  }
+]

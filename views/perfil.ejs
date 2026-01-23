@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Perfil | Sueños Valenti</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+
+  <body class="<%= tema %>">
+    <%- include('partials/header') %>
+
+    <main class="page-content">
+      <h2>Perfil de usuario</h2>
+
+      <ul class="user-data">
+        <li><strong>Nombre:</strong> <%= usuario.nombre %></li>
+        <li><strong>Email:</strong> <%= usuario.email %></li>
+        <li><strong>Edad:</strong> <%= usuario.edad %></li>
+        <li><strong>Ciudad:</strong> <%= usuario.ciudad %></li>
+        <li><strong>Intereses:</strong> <%= usuario.intereses %></li>
+      </ul>
+    </main>
+
+    <%- include('partials/footer') %>
+  </body>
+</html>
